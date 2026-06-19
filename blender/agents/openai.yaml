@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender"
+  short_description: "以需求澄清、谨慎建模和多视角截图复查驱动 Blender 生产工作流"
+  default_prompt: "Use $blender to clarify a 3D modeling task, enter Blender carefully, and refine the model through iterative viewport inspection and validation."
